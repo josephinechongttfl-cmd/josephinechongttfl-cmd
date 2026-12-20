@@ -7,7 +7,7 @@ screen.tracer(0, 0)
 screen.setup(width=410, height=650, startx=-1, starty=0)
 squares, current_block, speed, bottom, line, high_score, running, timer, mod = {}, [], 500, [], [], 0, True, False, []
 
-def square(colour): #fix lag
+def square(colour): 
     global left_x, right_x, down_x, sq, initial, orientation, block
     draw.goto(squares[sq][1], squares[sq][2])
     draw.pendown()
